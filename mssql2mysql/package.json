@@ -1,0 +1,50 @@
+{
+  "name": "mssql2mysql",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "dbinfo": "node dbinfo.js",
+    "migrate": "node migrate.js",
+    "truncate": "node truncate.js",
+    "tables": "node tables.js",
+    "altervarchar": "node altervarchar.js",
+    "altervarcharmax": "node altervarcharmax.js",
+    "alterlongtext": "node alterlongtext.js",
+    "altertext": "node altertext.js",
+    "altervarcharn": "node altervarcharn.js",
+    "compare": "node compare.js",
+    "transfer": "node transferdatas.js",
+    "transferdataandtables": "node transferdatas.js",
+    "destinationtruncate": "node destinationTruncate.js",
+    "selectstar": "node destinationselectstar.js",
+    "transfertableswitharray": "node transfertableswitharray.js",
+    "checksourceanddes": "node checkSourceandDestinationTableInformations.js",
+    "checksourceanddestination": "node checksourceanddestination.js",
+    "checkoriginalsourceanddestination": "node checkoriginalsourceanddestination.js",
+    "checkindexinmssql": "node checkindexinmssql.js",
+    "detailedtableanalysis": "node detailedtableanalysis.js",
+    "checkpkandfk": "node checkpkandfk.js",
+    "addpk": "node addpk.js",
+    "testdestination": "node connectDestination.js",
+    "destinationaltervarcharn": "node destinationaltervarcharn.js",
+    "destinationaltervarcharmax": "node destinationaltervarcharmax.js",
+    "addindex": "node addindex.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "mssql": "^12.0.0",
+    "mysql2": "^3.15.2",
+    "ssh2": "^1.15.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
