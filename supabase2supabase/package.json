@@ -1,0 +1,46 @@
+{
+    "name": "supabase2supabase",
+    "version": "1.0.0",
+    "description": "Supabase to Supabase migration and transfer tools",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "start": "node index.js",
+        "dev": "nodemon index.js",
+        "dbinfo": "node dbinfo.js",
+        "migrate": "node migrate.js",
+        "migrateordered": "node migrateordered.js",
+        "truncate": "node truncate.js",
+        "tables": "node tables.js",
+        "compare": "node compare.js",
+        "transfer": "node transferdatas.js",
+        "transferdataandtables": "node transferdatas.js",
+        "destinationtruncate": "node destinationTruncate.js",
+        "selectstar": "node destinationselectstar.js",
+        "transfertableswitharray": "node transfertableswitharray.js",
+        "checksourceanddes": "node checkSourceandDestinationTableInformations.js",
+        "checksourceanddestination": "node checksourceanddestination.js",
+        "checkoriginalsourceanddestination": "node checkoriginalsourceanddestination.js",
+        "addpk": "node addpk.js",
+        "addindex": "node addindex.js",
+        "addrls": "node addrls.js",
+        "testdestination": "node connectDestination.js"
+    },
+    "keywords": [
+        "supabase",
+        "postgresql",
+        "migration",
+        "transfer"
+    ],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "dependencies": {
+        "dotenv": "^17.2.3",
+        "pg": "^8.11.0",
+        "@supabase/supabase-js": "^2.38.0"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.10"
+    }
+}
