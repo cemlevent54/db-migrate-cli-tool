@@ -167,6 +167,15 @@ npm run addrls <table> [policy_name] [policy_type]
 # Policy Types: ALL, SELECT, INSERT, UPDATE, DELETE
 ```
 
+### `syncrls.js` — Sync RLS Policies from Source to Destination
+- **Purpose**: Finds all RLS policies in Source database, compares with Destination, and adds missing policies to Destination. This ensures RLS policies are migrated along with data.
+```bash
+npm run syncrls                    # sync all RLS policies from all tables
+npm run syncrls <table>            # sync RLS policies for a specific table
+# Example: npm run syncrls products
+# Example: npm run syncrls
+```
+
 ## Notes and Tips
 - Connection strings: Use PostgreSQL connection string format for `SOURCE_DATABASE_URL` and `DESTINATION_DATABASE_URL`.
 - Table names: PostgreSQL is case-sensitive; use lowercase table names for consistency.

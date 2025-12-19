@@ -24,6 +24,7 @@
         "addpk": "node addpk.js",
         "addindex": "node addindex.js",
         "addrls": "node addrls.js",
+        "syncrls": "node syncrls.js",
         "testdestination": "node connectDestination.js"
     },
     "keywords": [
